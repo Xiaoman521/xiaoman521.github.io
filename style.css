@@ -31,8 +31,8 @@ a:focus-visible,button:focus-visible {outline:3px solid #ac6980;outline-offset:4
 nav {height:56px;display:flex;align-items:center;justify-content:space-between;gap:14px}
 nav div,.contacts,.resources {display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px}
 nav a {color:var(--muted);text-decoration:none;font-size:.9rem}
-nav .home {font-weight:700;color:var(--ink);letter-spacing:-.03em}
-nav .home i {color:var(--wine);font-style:normal}
+nav .home {display:inline-flex;align-items:center;flex-shrink:0}
+nav .home img {display:block;width:clamp(62px,14vw,104px);height:auto}
 nav a[aria-current] {color:var(--wine);text-decoration:underline;text-underline-offset:6px}
 .hero {display:grid;grid-template-columns:minmax(0,1fr) 29%;align-items:center;gap:6%;padding:56px 0 40px}
 h1,h2,h3,p,figure {margin:0}
