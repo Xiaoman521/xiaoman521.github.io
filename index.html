@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xiaoman Li · Robot Learning</title>
+<meta name="description" content="Xiaoman Li’s research on real-world reinforcement learning and dexterous manipulation, selected publications, and education.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar"><nav aria-label="Sections" class="wrap"><a class="home" href="#about" aria-label="Xiaoman Li, home">XL<i>.</i></a><div><a href="#about">about</a><a href="#news">news</a><a href="#publications">publications</a><a href="#education">education</a></div></nav></header>
+<main class="wrap">
+<section class="hero" id="about" aria-labelledby="name">
+<figure><img class="photo" src="assets/xiaoman.jpg" alt="Portrait of Xiaoman Li" width="1200" height="799"></figure>
+<div class="copy"><h1 id="name">Xiaoman Li</h1><p class="tag">Embodied AI &amp; Robot Learning</p>
+<p class="bio">I’m a first-year PhD student at the <a href="http://www.cad.zju.edu.cn/index.html">State Key Laboratory of CAD&amp;CG</a> at Zhejiang University, advised by <a href="https://cshen.github.io/">Chunhua Shen</a>. I also work with <a href="https://baichenjia.cn/">Chenjia Bai</a> as a research intern at TeleAI. My current research focuses on <strong>real-world RL and dexterous manipulation</strong>.</p>
+<p class="bio">I earned a B.Eng. from Zhejiang University and a B.S. from UIUC, both in electrical engineering, graduating from UIUC with Bronze Tablet honors.</p>
+<p class="bio">If you’re working on robot learning or just curious about it, I’d love to hear from you!</p>
+<div class="contacts"><a href="mailto:xiaoman9@illinois.edu.cn"><img src="assets/icons/email.svg" alt="">Email</a><a href="https://github.com/Xiaoman521"><img src="assets/icons/github.svg" alt="">GitHub</a><a href="https://openreview.net/profile?id=%7EXiaoman_Li2"><img src="assets/icons/openreview.png" alt="">OpenReview</a><a href="https://x.com/shermanli8760?s=11"><img src="assets/icons/x.svg" alt="">X</a><a href="https://xhslink.cn/o/57jmYJyG6vX"><img src="assets/icons/rednote.svg" alt="">RedNote</a></div><p class="wechat"><img src="assets/icons/wechat.svg" alt="">WeChat · Sherman_astra</p>
+</div></section>
+<section id="news"><h2>news</h2>
+<ul class="news-list">
+<li><time datetime="2026-10">Oct 2026</time><span>🎉 We released <a href="https://arxiv.org/abs/2610.20504">GR-BC</a>, our CoRL paper on learning precise robot manipulation from human interventions.</span></li>
+<li><time datetime="2026-07">Jul 2026</time><span>I graduated from Zhejiang University with a B.Eng. in Electrical Engineering and was named an Outstanding Graduate of Zhejiang Province.</span></li>
+<li><time datetime="2026-05">May 2026</time><span>I graduated from UIUC with <a href="https://studentcode.illinois.edu/article3/part4/3-404">University Honors (Bronze Tablet)</a>, ranking in the top 3% of my college’s graduating class.</span></li>
+</ul></section>
+<section id="publications"><h2>selected publications</h2>
+<article class="paper"><figure class="media"><video muted loop playsinline preload="metadata" poster="assets/grbc.jpg" aria-label="A real robot recovers during graphics card insertion" src="assets/grbc.mp4"></video><button type="button" hidden>Play</button></figure><div><div class="venue">CoRL 2026</div><h3><a href="https://gr-bc.github.io/">Graph-Reweighted Behavior Cloning with Human Interventions for Precise Robotic Manipulation</a></h3><p class="authors"><b>Xiaoman Li</b>, Zhiqiang Yang, Jiayu Hu, Jipeng Kong, Yang Zhang, Jingwei Zhang, Fangzheng Yan, Chunhua Shen, Chenjia Bai</p><p class="description">Even a failed attempt can contain a useful recovery. GR-BC connects states across robot trials and gives more weight to actions that move the robot closer to success.</p><div class="resources"><a href="https://gr-bc.github.io/">Project</a><a href="https://arxiv.org/abs/2610.20504">arXiv</a><a href="https://github.com/Gamma-Robot/GR-BC">Code</a><a href="https://x.com/shermanli8760/status/2111497190179008553">X</a><a href="https://mp.weixin.qq.com/s/P94V9SbLXk4G7QhWGowP1A"><img class="publisher-icon" src="assets/icons/jiqizhixin.jpg" alt="">机器之心</a><a href="https://mp.weixin.qq.com/s/0YIP2Vm_JhwsEwLe56EFBw"><img class="publisher-icon" src="assets/icons/sourcemind.jpg" alt="">SourceMind</a></div></div></article>
+<article class="paper"><figure class="media"><a href="assets/notvla.png" aria-label="Enlarge the NoTVLA overview figure"><img src="assets/notvla.png" alt="Complete NoTVLA overview, from kinematics-aware data through modality alignment to robot interaction"></a></figure><div><div class="venue">NeurIPS 2026</div><h3><a href="https://neurips.cc/virtual/2026/poster/151525">NoTVLA: Semantics-Preserving Robot Adaptation via Narrative Action Interfaces</a></h3><p class="authors">Zheng Huang, Mingyu Liu, Xiaoyi Lin, Muzhi Zhu, Canyu Zhao, Zongze Du, Ye Lin, <b>Xiaoman Li</b>, Yiduo Jia, Hao Zhong, Hao Chen, Chunhua Shen</p><p class="description">NoTVLA uses sparse end-effector trajectories to adapt vision-language models to robot tasks while preserving their ability to follow new instructions.</p><div class="resources"><a href="https://neurips.cc/virtual/2026/poster/151525">NeurIPS</a><a href="https://arxiv.org/abs/2510.03895">arXiv</a><a href="https://openreview.net/forum?id=a0zV7TNKuT">OpenReview</a></div></div></article>
+<article class="paper"><figure class="media"><video muted loop playsinline preload="metadata" poster="assets/tinker.jpg" aria-label="Tinker multi-view editing results compared with other methods" src="assets/tinker.mp4"></video><button type="button" hidden>Play</button></figure><div><div class="venue">ICLR 2026</div><h3><a href="https://aim-uofa.github.io/Tinker/">Tinker: Generalizable 3D Editing through Sparse Inputs without Per-Scene Finetuning</a></h3><p class="authors">Canyu Zhao*, <b>Xiaoman Li*</b>, Tianjian Feng, Zhiyue Zhao, Hao Chen, Chunhua Shen</p><p class="description">Given a few views of a scene and an edit instruction, Tinker generates consistent edited views without retraining on each new scene.</p><div class="resources"><a href="https://aim-uofa.github.io/Tinker/">Project</a><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/e2ec2530db26b54d0b3b060c1e4a1bda-Abstract-Conference.html">ICLR</a><a href="https://arxiv.org/abs/2508.14811">arXiv</a><a href="https://openreview.net/forum?id=j7Vt2lp2jX">OpenReview</a><a href="https://github.com/aim-uofa/Tinker">Code</a></div></div></article>
+
+</section>
+<section id="education"><h2>education</h2>
+<div class="school"><img src="assets/uiuc.svg" alt=""><div><h3><a href="https://illinois.edu/">University of Illinois Urbana-Champaign</a></h3><p>B.S. in Electrical Engineering</p><p class="detail">University Honors (Top3%) · Dean’s List × 3</p></div><time>Aug 2022 – May 2026</time></div>
+<div class="school"><img src="assets/zju.png" alt=""><div><h3><a href="https://www.zju.edu.cn/english/">Zhejiang University</a></h3><p>B.Eng. in Electrical Engineering</p><p class="detail">Rank 1/71 · National Scholarship × 3</p></div><time>Aug 2022 – Jul 2026</time></div>
+</section>
+</main>
+<footer class="wrap"><span>Xiaoman Li</span><a href="#about">Back to top ↑</a></footer>
+<script>
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+for (const video of document.querySelectorAll('video')) {
+  const button = video.nextElementSibling;
+  let manuallyPaused = false;
+  function updateControl() {
+    button.textContent = video.paused ? 'Play' : 'Pause';
+    button.setAttribute('aria-label', button.textContent + ' · ' + video.getAttribute('aria-label'));
+  }
+  button.hidden = false;
+  video.addEventListener('play', updateControl);
+  video.addEventListener('pause', updateControl);
+  button.addEventListener('click', () => {
+    manuallyPaused = !video.paused;
+    if (manuallyPaused) video.pause();
+    else video.play().catch(updateControl);
+  });
+  updateControl();
+  new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) video.pause();
+    else if (!manuallyPaused && !reducedMotion.matches) video.play().catch(updateControl);
+  }).observe(video);
+}
+const sections = [...document.querySelectorAll('main section')];
+function markSection() {
+  const end = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+  const section = end ? sections.at(-1) : sections.filter(s => s.getBoundingClientRect().top < 110).pop() || sections[0];
+  for (const link of document.querySelectorAll('nav div a')) {
+    if (link.hash === '#' + section.id) link.setAttribute('aria-current','location');
+    else link.removeAttribute('aria-current');
+  }
+}
+window.addEventListener('scroll', markSection, {passive:true});
+markSection();
+</script>
+</body></html>
