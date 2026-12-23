@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Xiaoman Li</title>
 <link rel="icon" type="image/png" sizes="96x96" href="assets/sherman-favicon.png">
-<meta name="description" content="Xiaoman Li’s research on real-world reinforcement learning and dexterous manipulation, selected publications, and education.">
-<link rel="stylesheet" href="style.css?v=20261208-2">
+<meta name="description" content="Xiaoman Li’s research on real-world reinforcement learning and dexterous manipulation, selected publications, products, and education.">
+<link rel="stylesheet" href="style.css?v=20261223-2">
 </head>
 <body>
-<header class="bar"><nav aria-label="Sections" class="wrap"><a class="home" href="#about" aria-label="Xiaoman Li, home"><img src="assets/sherman-logo.png" alt="Sherman"></a><div><a href="#about">about</a><a href="#news">news</a><a href="#publications">publications</a><a href="#education">education</a></div></nav></header>
+<header class="bar"><nav aria-label="Sections" class="wrap"><a class="home" href="#about" aria-label="Xiaoman Li, home"><img src="assets/sherman-logo.png" alt="Sherman"></a><div><a href="#about">about</a><a href="#news">news</a><a href="#publications">publications</a><a href="#products">products</a><a href="#education">education</a></div></nav></header>
 <main class="wrap">
 <section class="hero" id="about" aria-labelledby="name">
 <figure><img class="photo" src="assets/xiaoman.jpg" alt="Portrait of Xiaoman Li" width="1200" height="799"></figure>
@@ -32,6 +32,26 @@
 <article class="paper"><figure class="media"><a href="assets/notvla.png" aria-label="Enlarge the NoTVLA overview figure"><img src="assets/notvla.png" alt="Complete NoTVLA overview, from kinematics-aware data through modality alignment to robot interaction"></a></figure><div><div class="venue">NeurIPS 2026</div><h3><a href="https://neurips.cc/virtual/2026/poster/151525">NoTVLA: Semantics-Preserving Robot Adaptation via Narrative Action Interfaces</a></h3><p class="authors">Zheng Huang, Mingyu Liu, Xiaoyi Lin, Muzhi Zhu, Canyu Zhao, Zongze Du, Ye Lin, <b>Xiaoman Li</b>, Yiduo Jia, Hao Zhong, Hao Chen, Chunhua Shen</p><p class="description">NoTVLA uses sparse end-effector trajectories to adapt vision-language models to robot tasks while preserving their ability to follow new instructions.</p><div class="resources"><a href="https://neurips.cc/virtual/2026/poster/151525">NeurIPS</a><a href="https://arxiv.org/abs/2510.03895">arXiv</a><a href="https://openreview.net/forum?id=a0zV7TNKuT">OpenReview</a></div></div></article>
 <article class="paper"><figure class="media"><video muted loop playsinline preload="metadata" poster="assets/tinker.jpg" aria-label="Tinker multi-view editing results compared with other methods" src="assets/tinker.mp4"></video><button type="button" hidden>Play</button></figure><div><div class="venue">ICLR 2026</div><h3><a href="https://aim-uofa.github.io/Tinker/">Tinker: Generalizable 3D Editing through Sparse Inputs without Per-Scene Finetuning</a></h3><p class="authors">Canyu Zhao*, <b>Xiaoman Li*</b>, Tianjian Feng, Zhiyue Zhao, Hao Chen, Chunhua Shen</p><p class="description">Given a few views of a scene and an edit instruction, Tinker generates consistent edited views without retraining on each new scene.</p><div class="resources"><a href="https://aim-uofa.github.io/Tinker/">Project</a><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/e2ec2530db26b54d0b3b060c1e4a1bda-Abstract-Conference.html">ICLR</a><a href="https://arxiv.org/abs/2508.14811">arXiv</a><a href="https://openreview.net/forum?id=j7Vt2lp2jX">OpenReview</a><a href="https://github.com/aim-uofa/Tinker">Code</a></div></div></article>
 
+</section>
+<section id="products"><h2>products</h2>
+<article class="paper">
+  <figure class="media">
+    <a href="https://github.com/Xiaoman521/DexGuitar"><img src="assets/dexguitar.png" alt="DexGuitar’s robot playing a blue electric guitar" loading="lazy"></a>
+  </figure>
+  <div>
+    <h3><a href="https://github.com/Xiaoman521/DexGuitar">DexGuitar</a></h3>
+    <p class="description">DexGuitar turns guitar videos into interactive 3D lessons. Slow down a riff, rotate the view, and watch two simulated hands play in sync with the tablature.</p>
+    <div class="resources">
+      <a href="https://github.com/Xiaoman521/DexGuitar">GitHub</a>
+      <a href="https://dexguitar-b75da6e13d.web.app/">Web Studio</a>
+      <a href="https://dexguitar-b75da6e13d.web.app/download/?lang=en" title="Download DexGuitar for macOS or Windows"><img class="publisher-icon" src="assets/icons/dexguitar.png" alt="">Desktop App</a>
+      <span class="social-links">
+        <a href="https://x.com/ShermanLi8760/status/2131645777445519772?a=jk4q61as4evN3yZLxVM&amp;s=20"><img class="publisher-icon" src="assets/icons/x.svg" alt="">X</a>
+        <a href="https://xhslink.com/o/9TvsR1rJmQO"><img class="publisher-icon" src="assets/icons/rednote.svg" alt="">RedNote</a>
+      </span>
+    </div>
+  </div>
+</article>
 </section>
 <section id="education"><h2>education</h2>
 <div class="school"><img src="assets/uiuc.svg" alt=""><div><h3><a href="https://illinois.edu/">University of Illinois Urbana-Champaign</a></h3><p>B.S. in Electrical Engineering</p><p class="detail">University Honors (Top3%) · Dean’s List × 3</p></div><time>Aug 2022 – May 2026</time></div>
@@ -65,13 +85,17 @@ for (const video of document.querySelectorAll('video')) {
 const sections = [...document.querySelectorAll('main section')];
 function markSection() {
   const end = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
-  const section = end ? sections.at(-1) : sections.filter(s => s.getBoundingClientRect().top < 110).pop() || sections[0];
+  const target = document.querySelector('main section:target');
+  const section = end
+    ? (target && target.getBoundingClientRect().top >= 75 ? target : sections.at(-1))
+    : sections.filter(s => s.getBoundingClientRect().top < 110).pop() || sections[0];
   for (const link of document.querySelectorAll('nav div a')) {
     if (link.hash === '#' + section.id) link.setAttribute('aria-current','location');
     else link.removeAttribute('aria-current');
   }
 }
 window.addEventListener('scroll', markSection, {passive:true});
+window.addEventListener('hashchange', markSection);
 markSection();
 </script>
 </body></html>

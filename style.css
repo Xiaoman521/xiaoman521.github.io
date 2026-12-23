@@ -51,6 +51,8 @@ h2 {font:italic 600 clamp(2.35rem,5vw,3rem)/1.05 "Cormorant Garamond",Georgia,se
 .paper {display:grid;grid-template-columns:27% minmax(0,1fr);gap:26px;align-items:start;padding:20px 0}
 .paper+.paper {border-top:1px solid var(--line)}
 .paper:first-of-type {padding-top:0}
+#products .paper {align-items:center}
+#products .media {justify-self:center}
 .media {position:relative;margin-top:3px}
 .media video,.media img {width:100%;aspect-ratio:16/10;object-fit:contain;background:#f7f6f4;border-radius:6px;display:block}
 .media img {background:transparent}
@@ -62,6 +64,7 @@ h3 a {text-decoration:none;color:inherit}
 .authors,.detail {color:var(--muted)}
 .authors b {color:var(--ink)}
 .resources {gap:6px;margin-top:10px}
+.social-links {display:flex;gap:inherit}
 .resources a {font-size:.76rem;border:1px solid #d5c4ca;border-radius:4px;padding:2px 9px;text-decoration:none}
 .resources a:hover {background:#fbf3f5}
 .press {font-size:.9rem;color:var(--muted);margin:6px 0 0}
@@ -87,6 +90,13 @@ figcaption {font-size:.72rem;color:var(--muted);margin:4px 0 0}.media:has(figcap
 .news-list {list-style:none;padding:0;margin:0;display:grid;gap:12px}
 .news-list li {display:grid;grid-template-columns:5.5rem 1fr;gap:12px;font-size:.94rem}
 .news-list time {font-size:.86rem;color:var(--muted);padding-top:2px}
-@media(max-width:400px){nav div{gap:8px}nav a{font-size:.8rem}}
+@media(max-width:450px){
+  nav.wrap{width:calc(100% - 24px)}
+  nav .home img{width:14vw}
+  nav,nav div{gap:8px}
+  nav a{font-size:.8rem}
+}
+@media(max-width:374px){nav,nav div{gap:6px}nav a{font-size:.75rem}}
+@media(max-width:345px){nav .home{display:none}nav div{width:100%;justify-content:space-between}}
 
 .publisher-icon {width:16px;height:16px;object-fit:contain;vertical-align:-3px;margin-right:5px}
